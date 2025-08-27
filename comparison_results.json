@@ -1,0 +1,20 @@
+{
+  "timestamp": "2025-08-19T21:29:01.270603",
+  "comparison": {
+    "performance": {
+      "v1_avg_time": 2.7020772298177085e-06,
+      "v2_avg_time": 0.12647004127502443,
+      "improvement": -4680374.705882353
+    },
+    "success": {
+      "v1": 0.0,
+      "v2": 0.0
+    },
+    "quality": {
+      "v1": 0.0,
+      "v2": 0
+    }
+  },
+  "v1_tests_run": 3,
+  "v2_tests_run": 5
+}

@@ -1,0 +1,81 @@
+{
+  "test_run": "2025-08-19T21:29:01.263248",
+  "firecrawl_version": "v2",
+  "summary": {
+    "total_tests": 5,
+    "successful": 0,
+    "failed": 5,
+    "test_types": [
+      "scrape_advanced",
+      "smart_crawl",
+      "scrape_basic",
+      "extract_single",
+      "screenshot"
+    ]
+  },
+  "results": [
+    {
+      "name": "V2 Basic Game Scrape",
+      "type": "scrape_basic",
+      "urls": [
+        "https://store.steampowered.com/app/730/CounterStrike_2/"
+      ],
+      "success": false,
+      "execution_time": 1.1920928955078125e-06,
+      "data_size": 0,
+      "quality_metrics": {},
+      "error": "'Firecrawl' object has no attribute 'scrape_url'"
+    },
+    {
+      "name": "V2 JSON Schema Extraction",
+      "type": "scrape_advanced",
+      "urls": [
+        "https://store.steampowered.com/app/381210/Dead_by_Daylight/"
+      ],
+      "success": false,
+      "execution_time": 5.245208740234375e-06,
+      "data_size": 0,
+      "quality_metrics": {},
+      "error": "'Firecrawl' object has no attribute 'scrape_url'"
+    },
+    {
+      "name": "Smart Crawl - Top Sellers",
+      "type": "smart_crawl",
+      "urls": [
+        "https://store.steampowered.com/search/?filter=topsellers"
+      ],
+      "success": false,
+      "execution_time": 3.0994415283203125e-05,
+      "data_size": 0,
+      "quality_metrics": {},
+      "error": "'Firecrawl' object has no attribute 'crawl_url'"
+    },
+    {
+      "name": "Extract Single Game",
+      "type": "extract_single",
+      "urls": [
+        "https://store.steampowered.com/app/1245620/ELDEN_RING/"
+      ],
+      "success": false,
+      "execution_time": 0.6323018074035645,
+      "data_size": 0,
+      "quality_metrics": {},
+      "error": "Bad Request: Failed to extract. Bad Request - [{'code': 'invalid_type', 'expected': 'array', 'received': 'object', 'path': ['urls'], 'message': 'Expected array, received object'}]"
+    },
+    {
+      "name": "Game Page Screenshots",
+      "type": "screenshot",
+      "urls": [
+        "https://store.steampowered.com/app/1091500/Cyberpunk_2077/"
+      ],
+      "success": false,
+      "execution_time": 1.0967254638671875e-05,
+      "data_size": 0,
+      "quality_metrics": {},
+      "error": "'Firecrawl' object has no attribute 'scrape_url'"
+    }
+  ],
+  "recommendations": [
+    "Performance is good - consider increasing batch sizes"
+  ]
+}

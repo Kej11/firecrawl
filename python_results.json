@@ -1,0 +1,46 @@
+{
+  "timestamp": "2025-08-19T22:05:00.700385",
+  "results": [
+    [
+      "Basic Scrape",
+      {
+        "success": true,
+        "time": 0.795985221862793
+      }
+    ],
+    [
+      "JSON Extract",
+      {
+        "success": false,
+        "error": "FirecrawlClient.scrape() got an unexpected keyword argument 'json_schema'"
+      }
+    ],
+    [
+      "Extract API",
+      {
+        "success": true,
+        "time": 4.639108896255493
+      }
+    ],
+    [
+      "Crawl",
+      {
+        "success": false,
+        "error": "FirecrawlClient.crawl() got an unexpected keyword argument 'async_mode'"
+      }
+    ],
+    [
+      "Batch",
+      {
+        "success": false,
+        "error": "'BatchScrapeJob' object is not subscriptable"
+      }
+    ]
+  ],
+  "summary": {
+    "successful": 2,
+    "total": 5,
+    "total_time": 5.435094118118286,
+    "avg_time": 1.0870188236236573
+  }
+}

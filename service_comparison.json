@@ -1,0 +1,78 @@
+{
+  "timestamp": "2025-08-19T22:10:54.406472",
+  "firecrawl": {
+    "results": [
+      {
+        "test": "basic_scrape",
+        "success": true,
+        "time": 1.7022690773010254,
+        "data_size": 43494,
+        "error": null
+      },
+      {
+        "test": "basic_scrape",
+        "success": true,
+        "time": 5.138322830200195,
+        "data_size": 17215,
+        "error": null
+      },
+      {
+        "test": "basic_scrape",
+        "success": true,
+        "time": 0.8382017612457275,
+        "data_size": 74516,
+        "error": null
+      },
+      {
+        "test": "extract",
+        "success": true,
+        "time": 6.978110074996948,
+        "data_size": 68,
+        "error": null
+      },
+      {
+        "test": "crawl",
+        "success": true,
+        "time": 7.302768230438232,
+        "data_size": 143003,
+        "error": null
+      }
+    ],
+    "avg_time": 4.391934394836426,
+    "success_rate": 1.0
+  },
+  "crawl4ai": {
+    "results": [
+      {
+        "test": "basic_scrape",
+        "success": true,
+        "time": 13.110226154327393,
+        "data_size": 40586,
+        "error": null
+      },
+      {
+        "test": "basic_scrape",
+        "success": true,
+        "time": 4.3502631187438965,
+        "data_size": 17734,
+        "error": null
+      },
+      {
+        "test": "basic_scrape",
+        "success": true,
+        "time": 8.685241222381592,
+        "data_size": 75006,
+        "error": null
+      },
+      {
+        "test": "full_content",
+        "success": true,
+        "time": 2.063481092453003,
+        "data_size": 41950,
+        "error": null
+      }
+    ],
+    "avg_time": 7.052302896976471,
+    "success_rate": 1.0
+  }
+}

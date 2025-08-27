@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-08-19T21:39:26.129306",
+  "api_version": "v3",
+  "summary": {
+    "total_tests": 6,
+    "successful": 0,
+    "failed": 6,
+    "average_time": 18.390531301498413,
+    "average_quality": 0.0
+  },
+  "results": [
+    {
+      "name": "Basic Scrape",
+      "type": "scrape",
+      "success": false,
+      "execution_time": 22.57915997505188,
+      "data_size": 0,
+      "quality_score": 0.0,
+      "extracted_fields": [],
+      "error": "Object of type Document is not JSON serializable"
+    },
+    {
+      "name": "JSON Extraction",
+      "type": "json_extract",
+      "success": false,
+      "execution_time": 23.16723895072937,
+      "data_size": 0,
+      "quality_score": 0.0,
+      "extracted_fields": [],
+      "error": "'Document' object has no attribute 'get'"
+    },
+    {
+      "name": "Extract",
+      "type": "extract",
+      "success": false,
+      "execution_time": 63.20003080368042,
+      "data_size": 0,
+      "quality_score": 0.0,
+      "extracted_fields": [],
+      "error": "Object of type ExtractResponse is not JSON serializable"
+    },
+    {
+      "name": "Batch Scrape",
+      "type": "batch",
+      "success": false,
+      "execution_time": 0.0006079673767089844,
+      "data_size": 0,
+      "quality_score": 0.0,
+      "extracted_fields": [],
+      "error": "FirecrawlClient.batch_scrape() got an unexpected keyword argument 'wait_until_done'"
+    },
+    {
+      "name": "Search",
+      "type": "search",
+      "success": false,
+      "execution_time": 1.395730972290039,
+      "data_size": 0,
+      "quality_score": 0.0,
+      "extracted_fields": [],
+      "error": "Unexpected search result format"
+    },
+    {
+      "name": "Smart Crawl",
+      "type": "crawl",
+      "success": false,
+      "execution_time": 0.0004191398620605469,
+      "data_size": 0,
+      "quality_score": 0.0,
+      "extracted_fields": [],
+      "error": "FirecrawlClient.crawl() got an unexpected keyword argument 'formats'"
+    }
+  ]
+}
